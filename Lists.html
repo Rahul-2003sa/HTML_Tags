@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: bisque;
+        }
+       
+        ul.arrow-list {
+            list-style: none; /* Remove default bullets */
+            padding-left: 20px;
+        }
+
+        ul.arrow-list li::before {
+            content: "➤"; /* Unicode arrow */
+            color: #000000;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Unordered Lists</h1>
+    <ul class="arrow-list">
+        <li>varun</li>
+        <li>pavan</li>
+        <li>yashwanth</li>
+        <li>rahul</li>
+    </ul>
+     <h1>ordered Lists</h1>
+    <ol type="A">
+        <li>varun</li>
+        <li>pavan</li>
+        <li>yashwanth</li>
+        <li>rahul</li>
+    </ul>
+   
+</body>
+</html>
